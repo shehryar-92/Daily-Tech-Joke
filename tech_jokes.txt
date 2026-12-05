@@ -611,3 +611,11 @@ The first string apologizes, "You'll have to excuse my friend, he's not null-ter
 
 =========================
 💻 Tech Joke: Debugging: Removing the needles from the haystack.
+
+=========================
+💻 Tech Joke: "Knock, knock."
+"Who's there?"
+
+[very long pause]
+
+"Java."
