@@ -619,3 +619,6 @@ The first string apologizes, "You'll have to excuse my friend, he's not null-ter
 [very long pause]
 
 "Java."
+
+=========================
+💻 Tech Joke: UDP is better in the COVID era since it avoids unnecessary handshakes.
