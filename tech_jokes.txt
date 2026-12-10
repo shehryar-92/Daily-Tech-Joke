@@ -632,3 +632,10 @@ I hope your code behaves the same on Monday as it did on Friday.
 
 =========================
 💻 Tech Joke: Your mama's so FAT she can't save files bigger than 4GB.
+
+=========================
+💻 Tech Joke: Hey Girl,
+Roses are #ff0000,
+Violets are #0000ff,
+I use hex codes,
+But I'd use RGB for you.
