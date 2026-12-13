@@ -645,3 +645,8 @@ But I'd use RGB for you.
 
 =========================
 💻 Tech Joke: Debugging: Removing the needles from the haystack.
+
+=========================
+💻 Tech Joke: "Can I tell you a TCP joke?"
+"Please tell me a TCP joke."
+"OK, I'll tell you a TCP joke."
