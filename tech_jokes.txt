@@ -656,3 +656,9 @@ But I'd use RGB for you.
 
 =========================
 💻 Tech Joke: ASCII silly question, get a silly ANSI.
+
+=========================
+💻 Tech Joke: "Honey, go to the store and buy some eggs."
+"OK."
+"Oh and while you're there, get some milk."
+He never returned.
